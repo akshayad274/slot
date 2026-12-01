@@ -24,7 +24,7 @@ Add your timetable using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
-'''
+```
 <!DOCTYPE html>
 <html> 
 <head>
@@ -129,8 +129,7 @@ Execute the program using runserver command.
          </table>   
     </body>
 </html>
-'''
-
+```
 ## OUTPUT
 <img width="1672" height="941" alt="Updated_Student_Timetable_Akshaya" src="https://github.com/user-attachments/assets/0b62e732-fd85-4bad-8541-19667285d131" />
 
