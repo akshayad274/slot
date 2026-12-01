@@ -132,7 +132,7 @@ Execute the program using runserver command.
 '''
 
 ## OUTPUT
-<img width="906" height="786" alt="Screenshot 2026-11-30 205403" src="https://github.com/user-attachments/assets/0880129c-8487-4f25-bf12-1c67d4eee0c3" />
+<img width="1672" height="941" alt="Updated_Student_Timetable_Akshaya" src="https://github.com/user-attachments/assets/0b62e732-fd85-4bad-8541-19667285d131" />
 
 
 ## RESULT
